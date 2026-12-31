@@ -1,0 +1,8 @@
+body{margin:0;padding:16px 16px 90px;background:#fff;color:#0c2119;font-family:sans-serif}
+h1{color:#0f4d38}
+.carte{display:block;background:#ecf7f1;padding:14px;margin:10px 0;border-radius:14px;color:#0c2119;text-decoration:none}
+input,textarea{width:100%;box-sizing:border-box;padding:12px;margin-bottom:10px;border:1px solid #cbe6d8;border-radius:10px;font-size:16px}
+textarea{height:140px}
+main button{background:#0f4d38;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:16px}
+nav{position:fixed;left:8px;right:8px;bottom:8px;display:flex;background:#0c2119;border-radius:30px;padding:8px}
+nav button{flex:1;background:none;border:0;color:#fff;font-size:12px;padding:10px 0}

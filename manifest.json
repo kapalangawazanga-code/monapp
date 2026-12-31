@@ -1,0 +1,10 @@
+{"name":"Apprendre avec ARSMAN07",
+"short_name":"ARSMAN07",
+"start_url":"./index.html",
+"display":"standalone",
+"background_color":"#ffffff",
+"theme_color":"#0f4d38",
+"icons":[
+{"src":"icone192.png","sizes":"192x192","type":"image/png"},
+{"src":"icone512.png","sizes":"512x512","type":"image/png"}
+]}
